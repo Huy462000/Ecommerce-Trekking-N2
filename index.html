@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TREKKAHOLIC Adventure</title>
+<meta name="description" content="Tour leo núi, trekking và đi bộ thiên nhiên cùng đội ngũ guide chuyên nghiệp.">
+<link rel="icon" href="images/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Chuyển đến nội dung</a>
+<div id="site-header"></div>
+
+<main id="main">
+<section class="hero">
+  <img class="hero-bg" src="images/hero.svg" alt="">
+  <div class="hero-in">
+    <h1>Mỗi bước chân<br>là một độ cao mới.</h1>
+    <p>Đi rừng cùng guide được đào tạo bài bản.
+    <br>Chọn cấp độ hợp với sức bạn, phần còn lại để chúng tôi lo.</br></p>
+    <a class="btn" href="#tours">Tìm tour phù hợp</a>
+    <ul class="ladder">
+      <li><b>Nature Walking</b><span>đỉnh dưới 1.800 m</span></li>
+      <li><b>Mountain Hiking</b><span>1.800 – 2.500 m</span></li>
+      <li><b>Trekking</b><span>2.500 – 3.200 m</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec about" id="about">
+  <div class="wrap two">
+    <div>
+      <h2>Ký danh nhà chinh phục</h2>
+      <p>Chúng tôi là đơn vị tổ chức leo núi chuyên nghiệp, với đội ngũ chuyên gia đi rừng được trang bị kiến thức và kỹ năng sinh tồn. Mỗi chuyến đi đặt an toàn lên trước, để bạn tận hưởng trọn vẹn hành trình.</p>
+    </div>
+    <div class="vals">
+      <article><img src="images/safety.svg" alt="" width="56" height="56"><h3>An toàn</h3><p>Ưu tiên hàng đầu để chuyến đi suôn sẻ.</p></article>
+      <article><img src="images/professional.svg" alt="" width="56" height="56"><h3>Chuyên nghiệp</h3><p>Học hỏi và nâng cao nghiệp vụ mỗi ngày.</p></article>
+      <article><img src="images/sustainable.svg" alt="" width="56" height="56"><h3>Bền vững</h3><p>Bảo tồn thiên nhiên, tạo thu nhập cho người dân bản địa.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec tours" id="tours">
+  <div class="wrap">
+    <h2>Những cung hiking nổi bật</h2>
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <p class="level-desc" id="levelDesc"></p>
+    <div class="chips" id="chips"></div>
+    <div class="car-head"><h3>Tour được yêu thích</h3><div><button id="prev" aria-label="Trước">‹</button><button id="next" aria-label="Sau">›</button></div></div>
+    <div class="car" id="car"></div>
+  </div>
+</section>
+
+<section class="sec why" id="why">
+  <div class="wrap">
+    <h2>Đồng hành cùng bạn trên mọi cung đường</h2>
+    <div class="grid3">
+      <article><span>🧭</span><h3>Lộ trình hợp lý</h3><p>Do chuyên gia nghiên cứu và khảo sát thực địa.</p></article>
+      <article><span>🌿</span><h3>Du lịch bền vững</h3><p>Tôn trọng sự nguyên bản của tự nhiên và văn hóa.</p></article>
+      <article><span>🤝</span><h3>Hỗ trợ 1:3 hoặc 1:5</h3><p>Guide quan sát và hỗ trợ nhanh chóng, kịp thời.</p></article>
+      <article><span>👥</span><h3>Tối đa 25 người</h3><p>Đoàn nhỏ để gắn kết và đảm bảo an toàn.</p></article>
+      <article><span>⛑️</span><h3>Đội ngũ chuyên nghiệp</h3><p>Guide thông thạo địa hình, được đào tạo bài bản.</p></article>
+      <article><span>🏕️</span><h3>Trải nghiệm đa dạng</h3><p>Hoạt động phù hợp với thể lực của từng người.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec guide" id="guide">
+  <div class="wrap two">
+    <div class="avatar" aria-hidden="true">ĐH</div>
+    <div>
+      <h2>Expert guide</h2>
+      <h3>Nguyễn Thành Huy – Adventure Guide</h3>
+      <p>Founder với 6 năm nghiên cứu, trải nghiệm và thiết kế tour, đảm bảo trải nghiệm khách hàng và giữ cam kết bền vững với thiên nhiên.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec stats">
+  <div class="wrap">
+    <h2>Du lịch biết trả ơn</h2>
+    <div class="grid4">
+      <div>
+        <svg class="stat-icon" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M43.6 24.5c0-1.4-.1-2.8-.4-4.1H24v7.8h11c-.5 2.5-2 4.7-4.2 6.1l6.6 5.1c3.9-3.6 6.2-8.8 6.2-14.9z"/><path fill="#34A853" d="M24 44c5.5 0 10.1-1.8 13.4-4.8l-6.6-5.1c-1.8 1.2-4 1.9-6.8 1.9-5.2 0-9.6-3.5-11.2-8.2l-6.8 5.2C9.3 39.5 16.1 44 24 44z"/><path fill="#FBBC05" d="M12.8 27.8a12 12 0 0 1 0-7.6L6 15a20 20 0 0 0 0 18z"/><path fill="#EA4335" d="M24 12.1c3 0 5.7 1 7.8 3.1l5.8-5.8C34.1 6.2 29.5 4 24 4 16.1 4 9.3 8.5 6 15l6.8 5.2c1.6-4.7 6-8.1 11.2-8.1z"/></svg>
+        <b>567+</b><span>Google · 4,9 sao</span>
+      </div>
+      <div>
+        <svg class="stat-icon" viewBox="0 0 48 48" aria-hidden="true"><path fill="#1877F2" d="M26.8 44V26h6l.9-7h-6.9v-4.5c0-2 .6-3.3 3.5-3.3H34V5c-.7-.1-3-.3-5.7-.3-5.6 0-9.4 3.4-9.4 9.7V19h-6.3v7h6.3v18z"/></svg>
+        <b>521+</b><span>Facebook · 4,9 sao</span>
+      </div>
+      <div>
+        <svg class="stat-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="21" r="10" fill="none" stroke="#00AA6C" stroke-width="4"/><circle cx="31" cy="21" r="10" fill="none" stroke="#00AA6C" stroke-width="4"/><circle cx="17" cy="21" r="3" fill="#14342b"/><circle cx="31" cy="21" r="3" fill="#14342b"/><path d="M18 34c3 3 9 3 12 0" fill="none" stroke="#14342b" stroke-linecap="round" stroke-width="3"/></svg>
+        <b>48+</b><span>Tripadvisor · 5 sao</span>
+      </div>
+      <div>
+        <svg class="stat-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="15" r="9" fill="#5b6b64"/><path fill="#5b6b64" d="M7 42a17 17 0 0 1 34 0z"/></svg>
+        <b>25</b><span>khách tối đa mỗi đoàn</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact">
+  <div class="wrap two">
+    <div><h2>Đặt chỗ hoặc hỏi nhanh</h2><p>Để lại thông tin, chúng tôi sẽ gọi lại trong ngày làm việc.</p></div>
+    <form id="form" novalidate>
+      <label>Họ tên<input name="name" required></label>
+      <label>Số điện thoại<input name="phone" type="tel" required></label>
+      <label>Tour quan tâm<select name="tour" id="tourSel"></select></label>
+      <button class="btn" type="submit">Gửi yêu cầu</button>
+      <p class="msg" id="msg" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<div id="site-footer"></div>
+<script src="JS/data.js"></script>
+<script src="JS/layout.js"></script>
+<script src="JS/main.js"></script>
+</body>
+</html>
