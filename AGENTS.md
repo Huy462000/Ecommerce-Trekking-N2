@@ -5,7 +5,7 @@
 
 - Tên dự án: **Trekaholic** – website đặt tour trekking và cắm trại trực tuyến tại Việt Nam.
 - Loại ứng dụng: ứng dụng đặt dịch vụ (Nhóm B), trọng tâm là lịch khởi hành theo đợt, số chỗ trống, giữ chỗ, trạng thái đơn và thanh toán trực tuyến.
-- Công nghệ: HTML, CSS, JavaScript, Bootstrap 5; PHP 8; MySQL (kết nối bằng PDO); PHPMailer; chạy trên XAMPP. Thanh toán chỉ dùng VNPay Sandbox. Không tự đổi sang framework hoặc ngôn ngữ khác khi chưa được nhóm đồng ý.
+- Công nghệ: HTML, CSS, JavaScript, Bootstrap 5 (giao diện viết bằng EJS); Node.js (bản LTS) + Express; MySQL (kết nối bằng thư viện mysql2, dùng prepared statements); express-session; bcrypt; Nodemailer; dotenv. Thanh toán chỉ dùng VNPay Sandbox. Quản lý thư viện bằng npm. Không tự đổi sang framework hoặc ngôn ngữ khác khi chưa được nhóm đồng ý.
 - Tài liệu cần đọc trước khi làm việc: README.md, REQUIREMENTS.md, docs/business-workflow.md, docs/user-roles.md.
 
 ## 2. Scope
@@ -38,6 +38,7 @@ Sau khi sửa mã nguồn:
 
 ## 5. Security
 - Không đưa mật khẩu, API key, token hoặc khóa cổng thanh toán vào mã nguồn; dùng file `.env` và đảm bảo file này có trong `.gitignore`.
+- Không đưa thư mục `node_modules/` lên GitHub; chỉ commit `package.json` và `package-lock.json`.
 - Không tự ý vô hiệu hóa kiểm tra bảo mật (kiểm tra dữ liệu đầu vào, phân quyền, kiểm tra chữ ký thanh toán).
 - Không sử dụng dữ liệu cá nhân thật khi chưa được phép; dữ liệu mẫu phải là dữ liệu giả.
 - Không thu thập thông tin sức khỏe chi tiết của khách hàng.

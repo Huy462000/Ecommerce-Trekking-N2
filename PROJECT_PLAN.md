@@ -7,7 +7,7 @@
 | Thành Huy | Trưởng nhóm / BA | Quản lý tiến độ, yêu cầu, GitHub Issues và điều phối nhóm | REQUIREMENTS.md, PROJECT_PLAN.md |
 | Doanh Doanh | UI/UX | Khảo sát giao diện, đề xuất thiết kế và chuẩn bị tài nguyên | docs/competitor-analysis.md (phần giao diện), bản phác thảo |
 | Tường Vy | Frontend | Xây dựng giao diện HTML/CSS/JavaScript | Trang danh sách, chi tiết, form đặt tour; docs/user-roles.md |
-| Ngọc Hà | Backend | Thiết kế dữ liệu, nghiệp vụ và API | API và logic số chỗ |
+| Ngọc Hà | Backend | Thiết kế dữ liệu, nghiệp vụ và API bằng Node.js + Express | API và logic số chỗ |
 | Long Huy | Database + Thanh toán | Thiết kế CSDL, tích hợp thanh toán | Sơ đồ CSDL, luồng thanh toán |
 | Hoàng Yến | QA / Integration | Lập kế hoạch kiểm thử, kiểm tra tích hợp và tài liệu | Test plan, docs/business-workflow.md |
 
@@ -15,7 +15,7 @@
 - **Giai đoạn 1 (Tuần 1–2): Khảo sát và xác định yêu cầu.** Phân tích 3 website, xác định vai trò, chức năng, quy trình; dùng AI phân tích và phản biện; tạo repository.
 - **Giai đoạn 2 (Tuần 3): Thiết kế giao diện.** Phác thảo các trang chính; chốt sơ đồ CSDL và danh sách API.
 - **Giai đoạn 3 (Tuần 4–7): Xây dựng các chức năng frontend.** Trang chủ, danh sách, chi tiết, đăng ký/đăng nhập, giỏ hàng, form đặt tour, trang quản trị.
-- **Giai đoạn 4 (Tuần 4–8): Phát triển backend và cơ sở dữ liệu.** API tour, lịch khởi hành, giữ chỗ, đơn hàng, thanh toán VNPay, email.
+- **Giai đoạn 4 (Tuần 4–8): Phát triển backend (Node.js + Express) và cơ sở dữ liệu.** API tour, lịch khởi hành, giữ chỗ, đơn hàng, thanh toán VNPay, email.
 - **Giai đoạn 5 (Tuần 9–10): Tích hợp và kiểm thử.** Ghép frontend với backend, kiểm thử theo tiêu chí nghiệm thu, sửa lỗi.
 - **Giai đoạn 6 (Tuần 11–12): Triển khai và hoàn thiện.** Triển khai bản demo, làm chức năng "Nên có" nếu còn thời gian, hoàn thiện tài liệu và báo cáo.
 
@@ -53,3 +53,5 @@
 | Xung đột mã nguồn, lệch cấu trúc dữ liệu giữa Frontend và Backend | Trung bình | Chốt sơ đồ CSDL và danh sách API trước tuần 3; mỗi chức năng một nhánh Git; Pull Request phải được người khác kiểm tra trước khi gộp |
 | Yêu cầu thay đổi giữa chừng | Trung bình | Mọi thay đổi phải cập nhật REQUIREMENTS.md sau khi nhóm đồng ý; ghi lại trong AI_USAGE_LOG.md nếu có dùng AI |
 | Lộ khóa thanh toán, mật khẩu trên repository công khai | Cao | Lưu trong file `.env`, thêm vào `.gitignore`; kiểm tra trước mỗi lần push |
+| Thành viên chưa quen Node.js và Express | Trung bình | Thống nhất khung dự án (cấu trúc thư mục, `package.json`, file kết nối CSDL) ngay từ đầu; Backend làm mẫu một chức năng hoàn chỉnh để các bạn khác làm theo |
+| Lệch phiên bản Node.js hoặc thư viện giữa các máy | Thấp | Cả nhóm dùng cùng bản Node.js LTS; commit `package-lock.json`; không đưa `node_modules/` lên GitHub |
