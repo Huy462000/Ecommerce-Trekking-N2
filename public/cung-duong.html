@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cung đường & lịch khởi hành 2027 | Trekaholic</title>
+<link rel="icon" type="image/jpeg" href="images/logo.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--g:#0b5d3b;--g2:#e6f3ec;--o:#e8590c;--bg:#fbf9f4;--ink:#1c1f1d;--mu:#6b716d;--ln:#e7e3da}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:14px/1.6 'Be Vietnam Pro',system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.18em}
+.logo img{width:36px;height:36px;border-radius:50%;display:block;flex:none}.logo i{width:26px;height:26px;border-radius:7px;background:var(--g);display:grid;place-items:center;color:#fff;font-style:normal;font-size:14px;letter-spacing:0}
+nav.m{display:flex;gap:26px;font-size:12.5px}nav.m a:hover,nav.m a.on{color:var(--g);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:99px;background:var(--g);color:#fff;font-weight:700;padding:9px 18px;font-size:13px}
+.btn.line{background:#fff;color:var(--ink);border:1px solid var(--ln)}.btn:hover{filter:brightness(1.1)}
+.tel{font-size:12.5px;margin-right:12px}
+.hero{position:relative;overflow:hidden;color:#fff;padding:74px 0 64px;min-height:290px;display:flex;align-items:center;background:#16241b}
+.hero-slides{position:absolute;inset:0;z-index:0}
+.hero-slide{position:absolute;inset:-4%;background-position:center;background-size:cover;opacity:0;transform:scale(1.03);transition:opacity 1.4s ease;will-change:transform,opacity}
+.hero-slide.is-active{opacity:1;animation:heroKenBurns 7.2s ease-in-out forwards}
+@keyframes heroKenBurns{
+  0%{transform:scale(1.02) translate3d(0,0,0)}
+  50%{transform:scale(1.09) translate3d(-1.4%,-0.8%,0)}
+  100%{transform:scale(1.13) translate3d(1.2%,-1.2%,0)}
+}
+.hero-fog{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.hero-fog span{position:absolute;bottom:-18%;width:58%;height:68%;border-radius:50%;filter:blur(36px);background:radial-gradient(closest-side,rgba(232,248,238,.36),rgba(232,248,238,0));opacity:.55;will-change:transform}
+.hero-fog .fog-a{left:-12%;animation:fogDriftA 18s ease-in-out infinite alternate}
+.hero-fog .fog-b{right:-10%;bottom:-24%;width:66%;height:74%;background:radial-gradient(closest-side,rgba(255,255,255,.32),rgba(255,255,255,0));animation:fogDriftB 24s ease-in-out infinite alternate}
+@keyframes fogDriftA{from{transform:translate3d(-6%,0,0) scale(1)}to{transform:translate3d(24%,-8%,0) scale(1.12)}}
+@keyframes fogDriftB{from{transform:translate3d(6%,-4%,0) scale(1.04)}to{transform:translate3d(-22%,4%,0) scale(1.16)}}
+.hero-overlay{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(96deg,rgba(11,36,24,.78) 0%,rgba(11,36,24,.46) 46%,rgba(11,36,24,.14) 100%),linear-gradient(180deg,rgba(0,0,0,.18) 0%,rgba(0,0,0,0) 45%,rgba(11,36,24,.36) 100%)}
+.hero>.wrap{position:relative;z-index:3;width:100%;display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.hero-copy{max-width:560px;animation:heroFadeUp .85s cubic-bezier(.22,1,.36,1) both}
+@keyframes heroFadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.hero h1{font-size:clamp(30px,4.2vw,42px);font-weight:800;line-height:1.14;text-shadow:0 4px 18px rgba(0,0,0,.35)}
+.hero p{max-width:500px;margin-top:10px;opacity:.94;font-size:14.5px;line-height:1.65;text-shadow:0 2px 10px rgba(0,0,0,.38)}
+.bc{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:99px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);font-size:11.5px;font-weight:600;opacity:1;margin-bottom:12px}
+.hero-switcher{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.hero-pill{position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.32);background:rgba(12,38,26,.46);color:#eaf8ef;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:99px;padding:7px 13px;font-size:11.5px;font-weight:600;display:inline-flex;align-items:center;gap:7px;transition:background .25s,border-color .25s,transform .25s}
+.hero-pill b{color:#B8D88A;font-size:10.5px;letter-spacing:.04em}
+.hero-pill:hover{background:rgba(22,91,51,.72);border-color:rgba(184,216,138,.75);transform:translateY(-2px)}
+.hero-pill.is-active{background:rgba(22,91,51,.85);border-color:#B8D88A;color:#fff}
+.hero-pill:after{content:'';position:absolute;left:0;bottom:0;height:2px;width:100%;background:#B8D88A;transform:scaleX(0);transform-origin:left}
+.hero-pill.is-active:after{animation:heroProgress 6s linear forwards}
+.hero.is-paused .hero-slide.is-active,.hero.is-paused .hero-pill.is-active:after{animation-play-state:paused}
+@keyframes heroProgress{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media(max-width:760px){.hero{padding:52px 0 42px;min-height:260px}.hero-switcher{width:100%}.hero-pill{padding:6px 11px;font-size:11px}}
+@media(prefers-reduced-motion:reduce){.hero-slide.is-active,.hero-fog span,.hero-copy,.hero-pill.is-active:after{animation:none}.hero-slide{transition:none}.hero-pill.is-active:after{transform:scaleX(1)}}
+section.s{padding:42px 0 6px}
+.eb{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--g)}
+h2{font-size:24px;font-weight:800;margin:2px 0 6px}.sub{color:var(--mu);font-size:13px;margin-bottom:18px;max-width:560px}
+/* cung đường */
+.rg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rc{background:#fff;border:1px solid var(--ln);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.rc .im{height:150px;background:linear-gradient(135deg,var(--card-start),var(--card-end));position:relative;overflow:hidden}
+.rc .im img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.rc .im span{position:absolute;left:12px;bottom:10px;background:var(--o);color:#fff;font-size:10px;font-weight:700;padding:2px 10px;border-radius:99px}
+.rc .bd{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.rc h3{font-size:16px}.rc p{font-size:12.5px;color:#4a504c}
+.st{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;background:var(--bg);border-radius:10px;padding:8px}
+.st div{font-size:10px;color:var(--mu);line-height:1.3}.st b{display:block;font-size:12.5px;color:var(--ink)}
+.acts{display:flex;gap:8px;margin-top:auto}.acts .btn{flex:1;padding:8px;font-size:12px}
+/* bản đồ */
+.mapbox{display:grid;grid-template-columns:260px 1fr;gap:14px}
+.ml{display:grid;gap:8px;align-content:start}
+.ml button{text-align:left;background:#fff;border:1px solid var(--ln);border-radius:12px;padding:10px 12px}
+.ml button.on{border-color:var(--g);background:var(--g2)}.ml small{display:block;color:var(--mu);font-size:11px}
+.mapbox iframe{width:100%;height:340px;border:0;border-radius:14px}
+/* lịch */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.chip{border:1px solid var(--ln);background:#fff;border-radius:99px;padding:6px 14px;font-size:12px;display:flex;align-items:center;gap:6px}
+.chip i{width:9px;height:9px;border-radius:50%;display:inline-block}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.cl{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
+.yr{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.mo{background:#fff;border:1px solid var(--ln);border-radius:14px;padding:10px 10px 8px}
+.mo h4{font-size:12px;margin-bottom:4px;display:flex;justify-content:space-between}.mo h4 span{font-weight:500;color:var(--mu);font-size:10px}
+.dg{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center;font-size:10.5px}
+.dg b{font-size:9px;color:var(--mu);font-weight:600}
+.dg span,.dg button{height:28px;border-radius:7px;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.dg button{border:0;background:var(--g2);font-weight:700;color:var(--g);position:relative}
+.dg button:hover{outline:2px solid var(--g)}.dg button.sel{background:var(--g);color:#fff}
+.dg button em{display:flex;gap:2px;margin-top:3px}.dg button em i{width:5px;height:5px;border-radius:50%;outline:1px solid #fff}
+.dg .past{color:#bbb}
+.side{position:sticky;top:76px;background:#fff;border:1px solid var(--ln);border-radius:14px;padding:16px}
+.side h3{font-size:15px;margin-bottom:2px}.dep{border:1px solid var(--ln);border-left-width:4px;border-radius:10px;padding:10px 12px;margin-top:10px}
+.dep b{font-size:13px}.dep small{display:block;color:var(--mu);font-size:11.5px}.dep .btn{margin-top:8px;padding:7px 14px;font-size:12px}
+.low{color:#a43d08;font-weight:700}
+.note{font-size:11px;color:var(--mu);margin-top:10px}
+
+/* ===== FOOTER ĐỒNG BỘ TRANG CHỦ ===== */
+.trail-wave-divider{display:block;width:100%;height:150px;margin-top:48px;margin-bottom:-1px}
+.hiker-bob{animation:hikerBob .9s ease-in-out infinite alternate}
+.hiker-static{display:none}
+@keyframes hikerBob{from{transform:translateY(0)}to{transform:translateY(-3px)}}
+@media(prefers-reduced-motion:reduce){.hiker-motion{display:none}.hiker-static{display:inline}}
+footer{background:#165B33;color:#E2F8F3;padding:24px 0 32px;font-size:14px;line-height:1.7}
+footer .fc{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.15)}
+footer h4{color:#fff;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin-bottom:12px}
+footer .fc a{display:block;color:#D2F4EC;margin-bottom:8px;transition:color .2s}
+footer .fc a:hover{color:#fff}
+footer .bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:20px;font-size:13px;color:#A7F0DD}
+
+@media(max-width:900px){nav.m,.tel{display:none}.rg,.mapbox,.cl,footer .fc{grid-template-columns:1fr}.yr{grid-template-columns:1fr 1fr}.side{position:static}.hero h1{font-size:30px}}
+@media(max-width:560px){.yr{grid-template-columns:1fr}}
+/* Tour dropdown */
+nav.m{align-items:center}.tour-menu{position:relative;height:56px;display:flex;align-items:center}.tour-trigger{display:flex;align-items:center;gap:5px;padding:0;border:0;background:transparent;color:inherit;font:inherit;cursor:pointer}.tour-trigger span{font-size:14px;transition:transform .2s}.tour-dropdown{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);width:min(850px,calc(100vw - 40px));padding:20px 24px;background:#fff;border:1px solid var(--ln);border-radius:0 0 14px 14px;box-shadow:0 16px 32px rgba(20,35,29,.14);grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;z-index:40}.tour-menu.open .tour-dropdown,.tour-menu:hover .tour-dropdown,.tour-menu:focus-within .tour-dropdown{display:grid}.tour-menu.open .tour-trigger span,.tour-menu:hover .tour-trigger span,.tour-menu:focus-within .tour-trigger span{transform:rotate(180deg)}.tour-dropdown section{min-width:0}.tour-dropdown h3{display:inline-block;min-width:150px;padding:8px 10px;border-left:4px solid var(--g);border-radius:6px;background:#edf4ef;font-size:15px!important;font-weight:900!important;letter-spacing:.01em;color:var(--g);margin:0 0 9px}.tour-dropdown section a{display:block;padding:4px 0;font-size:12.5px;font-weight:400!important;color:var(--ink)!important;white-space:normal}.tour-dropdown section a:hover{color:var(--g)!important;text-decoration:underline}@media(max-width:900px){.tour-dropdown{display:none!important}}
+</style>
+<link rel="stylesheet" href="css/ecommerce-header.css?v=layout-3">
+<link rel="stylesheet" href="css/style.css?v=2026-12-26-6">
+</head>
+<body>
+<header class="site-header">
+ <div class="site-header-inner">
+  <a class="site-brand" href="index.html"><img src="images/logo.jpg" alt="" width="40" height="40">TREKAHOLIC</a>
+  <nav class="site-nav" aria-label="Điều hướng chính">
+   <a href="index.html" class="">Trang chủ</a>
+   <div class="site-tour"><button class="site-tour-trigger " type="button" aria-expanded="false">Tour <span class="chevron">⌄</span></button><div class="site-tour-dropdown"><section><h3>Nature Walking</h3><a href="tour-detail.html?tour=8-nang-tien">8 Nàng Tiên</a><a href="tour-detail.html?tour=bu-gia-map">Bù Gia Mập</a><a href="tour-detail.html?tour=ta-dung-chu-bluk">Tà Đùng – Chư Bluk</a><a href="tour-detail.html?tour=walking-hon-ba">Walking Hòn Bà</a></section><section><h3>Mountain Hiking</h3><a href="tour-detail.html?tour=bidoup-ta-giang">Bidoup – Tà Giang</a><a href="tour-detail.html?tour=hiking-da-bia-phu-yen">Hiking Đá Bia Phú Yên</a><a href="tour-detail.html?tour=ngu-long-cong-chua">Ngũ Long Công Chúa</a><a href="tour-detail.html?tour=ta-nang-phan-dung">Tà Năng Phan Dũng</a><a href="tour-detail.html?tour=thac-k50">Thác K50</a></section><section><h3>Trekking</h3><a href="tour-detail.html?tour=ky-quan-san">Ky Quan San</a><a href="tour-detail.html?tour=langbiang">LangBiang</a><a href="tour-detail.html?tour=lao-than">Lảo Thẩn</a><a href="tour-detail.html?tour=lung-cung">Lùng Cúng</a><a href="tour-detail.html?tour=ngu-chi-son">Ngũ Chỉ Sơn</a><a href="tour-detail.html?tour=nhiu-co-san">Nhìu Cồ San</a><a href="tour-detail.html?tour=phu-sa-phin-ta-xua">Phu Sa Phìn (Tà Xùa)</a><a href="tour-detail.html?tour=ta-chi-nhu">Tà Chì Nhù</a></section></div></div>
+   <a href="cung-duong.html" class="current">Cung đường</a><a href="ve-trekaholic.html" class="">Về Trekaholic</a>
+  </nav>
+  <div class="site-actions">
+   <button class="site-icon-button" type="button" data-search-toggle aria-label="Tìm kiếm" aria-expanded="false"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.7"></circle><path d="m16 16 4.5 4.5"></path></svg></button>
+   <a class="site-icon-link" href="wishlist.html" aria-label="Yêu thích"><svg viewBox="0 0 24 24"><path d="M20.8 8.8c0 5.1-8.8 10.2-8.8 10.2S3.2 13.9 3.2 8.8a4.6 4.6 0 0 1 8.8-1.7 4.6 4.6 0 0 1 8.8 1.7Z"></path></svg><span class="site-badge" data-wishlist-count>0</span></a>
+   <a class="site-icon-link" href="cart.html" aria-label="Giỏ hàng"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.1 11.2a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.6L21 8H6"></path><circle cx="10" cy="20" r="1"></circle><circle cx="18" cy="20" r="1"></circle></svg><span class="site-badge" data-cart-count>0</span></a>
+   <div class="site-account"><button class="site-account-trigger" type="button" aria-expanded="false">Tài khoản <span>⌄</span></button><div class="site-account-menu"><a href="account.html#profile">Hồ sơ cá nhân</a><a href="account.html#orders">Đơn hàng của tôi</a><a href="account.html#admin">Trang quản trị Admin</a><button type="button" data-signout>Đăng xuất</button></div></div>
+   <a class="site-cta" href="tours.html#dat-tour">Đặt tour</a>
+  </div>
+  <button class="site-hamburger" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="site-drawer"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"></path></svg></button>
+ </div>
+ <div class="site-drawer" id="site-drawer"><div class="site-drawer-inner"><nav class="site-drawer-nav" aria-label="Điều hướng di động"><a href="index.html" class="">Trang chủ</a><details><summary>Tour <span>⌄</span></summary><div class="mobile-tour-list"><h4>Nature Walking</h4><a href="tour-detail.html?tour=8-nang-tien">8 Nàng Tiên</a><a href="tour-detail.html?tour=bu-gia-map">Bù Gia Mập</a><a href="tour-detail.html?tour=ta-dung-chu-bluk">Tà Đùng – Chư Bluk</a><a href="tour-detail.html?tour=walking-hon-ba">Walking Hòn Bà</a><h4>Mountain Hiking</h4><a href="tour-detail.html?tour=bidoup-ta-giang">Bidoup – Tà Giang</a><a href="tour-detail.html?tour=hiking-da-bia-phu-yen">Hiking Đá Bia Phú Yên</a><a href="tour-detail.html?tour=ngu-long-cong-chua">Ngũ Long Công Chúa</a><a href="tour-detail.html?tour=ta-nang-phan-dung">Tà Năng Phan Dũng</a><a href="tour-detail.html?tour=thac-k50">Thác K50</a><h4>Trekking</h4><a href="tour-detail.html?tour=ky-quan-san">Ky Quan San</a><a href="tour-detail.html?tour=langbiang">LangBiang</a><a href="tour-detail.html?tour=lao-than">Lảo Thẩn</a><a href="tour-detail.html?tour=lung-cung">Lùng Cúng</a><a href="tour-detail.html?tour=ngu-chi-son">Ngũ Chỉ Sơn</a><a href="tour-detail.html?tour=nhiu-co-san">Nhìu Cồ San</a><a href="tour-detail.html?tour=phu-sa-phin-ta-xua">Phu Sa Phìn (Tà Xùa)</a><a href="tour-detail.html?tour=ta-chi-nhu">Tà Chì Nhù</a></div></details><a href="cung-duong.html" class="current">Cung đường</a><a href="ve-trekaholic.html" class="">Về Trekaholic</a></nav>
+  <div class="site-mobile-actions"><button type="button" data-search-toggle><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.7"></circle><path d="m16 16 4.5 4.5"></path></svg>Tìm kiếm</button><a href="wishlist.html"><svg viewBox="0 0 24 24"><path d="M20.8 8.8c0 5.1-8.8 10.2-8.8 10.2S3.2 13.9 3.2 8.8a4.6 4.6 0 0 1 8.8-1.7 4.6 4.6 0 0 1 8.8 1.7Z"></path></svg>Yêu thích <span class="site-badge" data-wishlist-count>0</span></a><a href="cart.html"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.1 11.2a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.6L21 8H6"></path><circle cx="10" cy="20" r="1"></circle><circle cx="18" cy="20" r="1"></circle></svg>Giỏ hàng <span class="site-badge" data-cart-count>0</span></a><a href="account.html#profile">Tài khoản</a></div><div class="site-mobile-account"><a href="account.html#profile">Hồ sơ cá nhân</a><a href="account.html#orders">Đơn hàng của tôi</a><a href="account.html#admin">Trang quản trị Admin</a><a href="#logout" data-signout>Đăng xuất</a></div><a class="site-cta site-mobile-cta" href="tours.html#dat-tour">Đặt tour</a></div></div>
+ <div class="site-search-panel"><form class="site-search-form"><input type="search" aria-label="Tìm tour" placeholder="Tìm tên tour hoặc cung đường…"><button class="site-cta" type="submit">Tìm</button></form><div class="site-search-results"></div></div>
+</header>
+
+<div class="hero" aria-label="Cung đường nổi bật">
+ <div class="hero-slides" id="hero-slides" aria-hidden="true">
+  <div class="hero-slide is-active" style="background-image:url('images/sinchai.png')"></div>
+  <div class="hero-slide" style="background-image:url('images/ta-nang-phan-dung.png')"></div>
+  <div class="hero-slide" style="background-image:url('images/lao-than.jpg.png')"></div>
+ </div>
+ <div class="hero-fog" aria-hidden="true"><span class="fog-a"></span><span class="fog-b"></span></div>
+ <div class="hero-overlay" aria-hidden="true"></div>
+ <div class="wrap">
+  <div class="hero-copy">
+   <div class="bc">Trang chủ › Cung đường</div>
+   <h1>Mỗi cung đường một tính cách</h1>
+   <p>Trekaholic khảo sát thực địa từng tháng để chọn những đường mòn đẹp, vừa sức và ít người qua lại.</p>
+  </div>
+  <div class="hero-switcher" id="hero-switcher" role="group" aria-label="Chọn cảnh cung đường">
+   <button type="button" class="hero-pill is-active" data-hero-idx="0" aria-pressed="true"><b>01</b> Sín Chải</button>
+   <button type="button" class="hero-pill" data-hero-idx="1" aria-pressed="false"><b>02</b> Tà Năng</button>
+   <button type="button" class="hero-pill" data-hero-idx="2" aria-pressed="false"><b>03</b> Lảo Thẩn</button>
+  </div>
+ </div>
+</div>
+
+<section class="s"><div class="wrap">
+ <div class="eb">Cung đường</div><h2>Ba cung đường đang mở</h2>
+ <p class="sub">Bấm “Xem trên bản đồ” để định vị cung đường, hoặc “Xem lịch” để lọc các ngày khởi hành.</p>
+ <div class="rg" id="routes"></div>
+</div></section>
+
+<section class="s"><div class="wrap">
+ <div class="eb">Bản đồ</div><h2>Các cung đường trên bản đồ</h2>
+ <div class="mapbox"><div class="ml" id="ml"></div><iframe id="map" loading="lazy" title="Bản đồ cung đường"></iframe></div>
+</div></section>
+
+<section class="s" id="lich"><div class="wrap">
+ <div class="eb">Lịch khởi hành</div><h2>Lịch khởi hành cả năm 2027</h2>
+ <p class="sub">Ô màu xanh là ngày có tour khởi hành. Bấm vào ngày để xem tour và số chỗ còn lại.</p>
+ <div class="chips" id="chips"></div>
+ <div class="cl"><div class="yr" id="yr"></div><aside class="side" id="side"></aside></div>
+</div></section>
+
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" class="trail-wave-divider" aria-hidden="true" viewBox="0 0 1440 180" preserveAspectRatio="none"><rect x="0" y="0" width="1440" height="180" fill="#165B33"/><path d="M0 78 L110 26 L210 58 L335 18 L455 62 L580 34 L695 76 L830 40 L960 72 L1110 24 L1235 58 L1345 28 L1440 72 L1440 180 L0 180 Z" fill="#124E2B"/><g fill="#0E3F23"><polygon points="108,42 122,18 136,42"/><polygon points="113,34 122,12 131,34"/><polygon points="130,45 141,26 152,45"/><polygon points="322,38 335,14 348,38"/><polygon points="340,42 351,24 362,42"/><polygon points="666,92 678,70 690,92"/><polygon points="732,96 746,72 760,96"/><polygon points="1156,56 1168,34 1180,56"/><polygon points="1174,58 1184,40 1194,58"/></g><path d="M0 65 C170 10 330 25 470 56 C620 90 780 106 930 78 C1090 48 1250 37 1440 75 L1440 106 C1250 68 1090 79 930 109 C780 137 620 121 470 87 C330 56 170 41 0 96 Z" fill="#B8D88A"/><path d="M0 94 C170 39 330 54 470 85 C620 119 780 135 930 107 C1090 77 1250 66 1440 104 L1440 143 C1250 105 1090 116 930 146 C780 174 620 158 470 124 C330 93 170 78 0 133 Z" fill="#2E5A27"/><g aria-hidden="true"><path d="M584 95 C592 110 600 125 603 158 L632 162 C627 132 618 112 608 92 Z" fill="#2E8F83"/><path d="M590 94 C598 110 606 126 609 159 L624 161 C620 132 611 112 602 93 Z" fill="#6FD6C2" opacity=".75"/><path class="trail-stream-ripple" d="M598 103 L605 119 M608 125 L616 144 M602 135 L608 153" stroke="#EAF8F5" stroke-width="2" stroke-dasharray="5 9" stroke-linecap="round" fill="none"/></g><path d="M28 111 C170 55 330 70 470 100 C620 134 780 150 930 122 C1090 92 1250 81 1412 119" fill="none" stroke="#F4F7E8" stroke-width="3" stroke-dasharray="14, 10" stroke-linecap="round" vector-effect="non-scaling-stroke"/><path id="trekking-trail-path" d="M28 111 C95 85 150 76 196 76 C214 75 224 61 249 60 C274 59 286 73 306 76 C362 82 418 89 470 100 C505 108 536 114 562 118 L648 128 C706 136 766 139 814 135 C830 134 844 123 864 123 C884 123 904 126 930 122 C1002 108 1076 96 1142 96 C1158 95 1168 83 1190 83 C1212 83 1224 93 1246 95 C1298 99 1346 105 1386 114" fill="none" stroke="none"/><g aria-hidden="true"><path d="M210 78 L224 63 L244 60 L264 60 L282 67 L292 78 Z" fill="#5D6F65"/><path d="M224 63 L244 60 L260 61 L252 74 L232 76 Z" fill="#8C9E93"/><path d="M260 61 L282 67 L292 78 L252 74 Z" fill="#46574E"/><path d="M224 63 Q244 57 264 60 Q252 66 234 65 Z" fill="#B8D88A"/><path d="M204 79 L214 70 L226 73 L228 79 Z" fill="#788A80"/><path d="M278 78 L286 71 L297 76 L297 80 Z" fill="#687A70"/></g><g aria-hidden="true"><polygon points="562,115 650,126 648,136 560,124" fill="#5C3B1E"/><polygon points="562,115 650,126 649,130 561,119" fill="#9A6A3E"/><line x1="580" y1="119" x2="588" y2="125" stroke="#472C15" stroke-width="1.2"/><line x1="612" y1="123" x2="620" y2="129" stroke="#472C15" stroke-width="1.2"/><ellipse cx="562" cy="121" rx="7" ry="4.5" fill="#6B7D72"/><ellipse cx="649" cy="132" rx="7" ry="4.5" fill="#5E7065"/></g><g aria-hidden="true"><path d="M812 138 L868 124 L872 135 L814 143 Z" fill="#4B663D" opacity=".75"/><rect x="814" y="133" width="12" height="5" rx="1.5" fill="#B08352" stroke="#5E3E22" stroke-width=".8"/><rect x="826" y="129" width="12" height="5" rx="1.5" fill="#9F7345" stroke="#5E3E22" stroke-width=".8"/><rect x="838" y="125" width="12" height="5" rx="1.5" fill="#B08352" stroke="#5E3E22" stroke-width=".8"/><rect x="850" y="122" width="13" height="5" rx="1.5" fill="#C29462" stroke="#5E3E22" stroke-width=".8"/><line x1="825" y1="133" x2="825" y2="140" stroke="#5E3E22" stroke-width="1.5"/><line x1="849" y1="125" x2="849" y2="133" stroke="#5E3E22" stroke-width="1.5"/><line x1="862" y1="122" x2="862" y2="131" stroke="#5E3E22" stroke-width="1.5"/></g><g aria-hidden="true"><path d="M1152 97 L1166 86 L1186 83 L1206 84 L1220 94 L1224 99 Z" fill="#596B61"/><path d="M1166 86 L1186 83 L1198 85 L1190 96 L1162 97 Z" fill="#8C9E93"/><path d="M1166 86 Q1185 80 1205 84 Q1194 89 1174 88 Z" fill="#B8D88A"/></g><g aria-hidden="true" transform="translate(1254 55)"><polygon points="-24,0 0,-22 24,0" fill="#E8590C"/><polygon points="0,-22 24,0 6,0" fill="#C44507"/><polygon class="trail-tent-glow" points="-7,0 0,-13 7,0" fill="#FDE6A8"/><line x1="-24" y1="0" x2="-30" y2="4" stroke="#DCCFA5" stroke-width="1"/><line x1="24" y1="0" x2="30" y2="4" stroke="#DCCFA5" stroke-width="1"/></g><g aria-hidden="true"><rect x="24" y="101" width="7" height="12" rx="2" fill="#DCCFA5" stroke="#123F33" stroke-width="1.2"/><rect x="24" y="104" width="7" height="3" fill="#165B33"/></g><g aria-hidden="true"><line x1="1410" y1="119" x2="1410" y2="76" stroke="#F4F7E8" stroke-width="2.4" stroke-linecap="round"/><path class="trail-flag-wave" d="M1410 77 L1432 84 L1410 92 Z" fill="#E8590C" stroke="#F4F7E8" stroke-width=".8"/><circle cx="1410" cy="76" r="2.2" fill="#DCCFA5"/></g><defs><g id="trekking-hiker-icon"><g transform="scale(0.78)"><ellipse cx="1" cy="1" rx="14" ry="3" fill="rgba(8,28,18,.38)"/><g><animateTransform attributeName="transform" type="rotate" values="-14 1 -40;14 1 -40;-14 1 -40" dur="0.96s" repeatCount="indefinite"/><path d="M1 -40 L-4 -31 L1 -24" stroke="#B7D2B0" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g><g><animateTransform attributeName="transform" type="rotate" values="20 -1 -24;-20 -1 -24;20 -1 -24" dur="0.96s" repeatCount="indefinite"/><path d="M-1 -24 L-5 -12 L-8 -2" stroke="#C6DCC0" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M-12 -3.4 L-4 -3.4 Q-1 -3.4 -1 0 L-12 0 Z" fill="#C4B489"/><rect x="-12" y="-1.4" width="11" height="1.8" rx=".9" fill="#5A4627"/></g><g><animateTransform attributeName="transform" type="rotate" values="-20 1 -24;20 1 -24;-20 1 -24" dur="0.96s" repeatCount="indefinite"/><path d="M1 -24 L6 -12 L4 -2" stroke="#F4F7E8" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M0 -3.4 L9 -3.4 Q12 -3.4 12 0 L0 0 Z" fill="#DCCFA5"/><rect x="0" y="-1.4" width="12" height="1.8" rx=".9" fill="#5A4627"/></g><g transform="rotate(-7 -12 -35)"><rect x="-22" y="-51" width="14" height="6.2" rx="3.1" fill="#DCCFA5" stroke="#123F33" stroke-width=".9"/><line x1="-18" y1="-51" x2="-18" y2="-44.8" stroke="#123F33" stroke-width="1"/><line x1="-12" y1="-51" x2="-12" y2="-44.8" stroke="#123F33" stroke-width="1"/><path d="M-21 -44 Q-22 -47 -17 -47 L-7 -46 Q-5 -45 -5 -42 L-6 -26 Q-6 -23 -10 -23 L-19 -24 Q-22 -25 -22 -29 Z" fill="#E8590C"/><path d="M-21 -43 Q-22 -46 -18 -46 L-15 -46 L-16 -24 L-19 -24 Q-22 -25 -22 -29 Z" fill="#C44507"/><path d="M-21.5 -41 Q-13 -39 -5 -41" stroke="#A63803" stroke-width="1.4" fill="none"/><rect x="-15" y="-42.5" width="3" height="5" rx="1" fill="#DCCFA5"/><rect x="-21" y="-33" width="5.5" height="7" rx="1.6" fill="#A7F0DD" opacity=".92"/></g><path d="M-9 -26 L5 -24" stroke="#123F33" stroke-width="2.5" stroke-linecap="round"/><path d="M-2 -45 Q-11 -43 -20 -46 Q-14 -39 -7 -41 Z" fill="#E8590C"><animateTransform attributeName="transform" type="rotate" values="-6 -2 -45;8 -2 -45;-6 -2 -45" dur="0.72s" repeatCount="indefinite"/></path><path d="M-6 -43 Q0 -47 6 -43 L7 -23 Q0 -21 -6 -23 Z" fill="#F4F7E8"/><path d="M-6 -43 Q0 -47 6 -43 L5 -37 Q0 -39 -6 -37 Z" fill="#165B33"/><line x1="2.5" y1="-44" x2="2" y2="-22" stroke="#B8D88A" stroke-width="1.4" stroke-linecap="round"/><path d="M-3 -43 Q1 -36 -1 -25" stroke="#123F33" stroke-width="2" stroke-linecap="round" fill="none"/><rect x="-1.6" y="-49.2" width="4.8" height="5.2" rx="2" fill="#F4F7E8"/><circle cx="1.5" cy="-52.5" r="5.8" fill="#F4F7E8"/><path d="M-3.8 -54.5 Q-4.6 -49 -0.8 -47.2" fill="none" stroke="#123F33" stroke-width="2" stroke-linecap="round"/><path d="M-8.2 -55.4 Q1 -58.2 11.4 -54.4 Q1 -52.8 -8.2 -55.4 Z" fill="#123F33"/><path d="M-4.6 -55.8 L-3.1 -62.2 Q1.5 -63.8 5.8 -61.6 L6.6 -55.1 Z" fill="#165B33"/><path d="M-4.1 -57 Q1 -58.3 6.1 -56.4" stroke="#DCCFA5" stroke-width="1.9" stroke-linecap="round" fill="none"/><g><animateTransform attributeName="transform" type="rotate" values="9 2 -40;-10 2 -40;9 2 -40" dur="0.96s" repeatCount="indefinite"/><path d="M2 -40 L6 -31 L12 -31" stroke="#F4F7E8" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="12" cy="-31" r="2.2" fill="#DCCFA5"/><line x1="11.5" y1="-35" x2="12.5" y2="-28" stroke="#123F33" stroke-width="3" stroke-linecap="round"/><line x1="12.5" y1="-29" x2="21" y2="0" stroke="#F4F7E8" stroke-width="1.9" stroke-linecap="round"/><ellipse cx="20.1" cy="-3.5" rx="2.6" ry=".9" transform="rotate(-16 20.1 -3.5)" fill="#E8590C"/></g></g></g><g id="fw-burst-gold" stroke-linecap="round"><line x1="0" y1="-8" x2="0" y2="-20" stroke="#FFD452" stroke-width="2.6"/><line x1="5.7" y1="-5.7" x2="14.1" y2="-14.1" stroke="#FFF8DC" stroke-width="2.2"/><line x1="8" y1="0" x2="20" y2="0" stroke="#FFD452" stroke-width="2.6"/><line x1="5.7" y1="5.7" x2="14.1" y2="14.1" stroke="#FF9B42" stroke-width="2.2"/><line x1="0" y1="8" x2="0" y2="20" stroke="#FFD452" stroke-width="2.6"/><line x1="-5.7" y1="5.7" x2="-14.1" y2="14.1" stroke="#FFF8DC" stroke-width="2.2"/><line x1="-8" y1="0" x2="-20" y2="0" stroke="#FFD452" stroke-width="2.6"/><line x1="-5.7" y1="-5.7" x2="-14.1" y2="-14.1" stroke="#FF9B42" stroke-width="2.2"/><circle cx="0" cy="-24" r="2.2" fill="#FFF8DC"/><circle cx="17" cy="-17" r="2" fill="#FFD452"/><circle cx="24" cy="0" r="2.2" fill="#FF9B42"/><circle cx="17" cy="17" r="2" fill="#FFF8DC"/><circle cx="0" cy="24" r="2.2" fill="#FFD452"/><circle cx="-17" cy="17" r="2" fill="#FF9B42"/><circle cx="-24" cy="0" r="2.2" fill="#FFF8DC"/><circle cx="-17" cy="-17" r="2" fill="#FFD452"/></g><g id="fw-burst-mint" stroke-linecap="round"><line x1="0" y1="-7" x2="0" y2="-18" stroke="#A7F0DD" stroke-width="2.4"/><line x1="5" y1="-5" x2="13" y2="-13" stroke="#B8D88A" stroke-width="2.1"/><line x1="7" y1="0" x2="18" y2="0" stroke="#FFD452" stroke-width="2.4"/><line x1="5" y1="5" x2="13" y2="13" stroke="#A7F0DD" stroke-width="2.1"/><line x1="0" y1="7" x2="0" y2="18" stroke="#B8D88A" stroke-width="2.4"/><line x1="-5" y1="5" x2="-13" y2="13" stroke="#FFD452" stroke-width="2.1"/><line x1="-7" y1="0" x2="-18" y2="0" stroke="#A7F0DD" stroke-width="2.4"/><line x1="-5" y1="-5" x2="-13" y2="-13" stroke="#B8D88A" stroke-width="2.1"/><circle cx="0" cy="-22" r="2" fill="#A7F0DD"/><circle cx="22" cy="0" r="2" fill="#FFD452"/><circle cx="0" cy="22" r="2" fill="#B8D88A"/><circle cx="-22" cy="0" r="2" fill="#FFF8DC"/></g></defs><g class="hiker-motion"><g><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.739;0.74;1" dur="30s" repeatCount="indefinite"/><animateMotion dur="30s" keyPoints="0;1;1" keyTimes="0;0.74;1" calcMode="linear" repeatCount="indefinite" rotate="auto"><mpath href="#trekking-trail-path" xlink:href="#trekking-trail-path"/></animateMotion><use href="#trekking-hiker-icon" xlink:href="#trekking-hiker-icon" class="hiker-bob"/></g><g transform="translate(1386 114)" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.739;0.74;0.985;1" dur="30s" repeatCount="indefinite"/><ellipse cx="0" cy="2" rx="12" ry="2.6" fill="rgba(8,28,18,.4)"><animate attributeName="rx" values="12;6;12;8;12;5;12;8;12" dur="3.6s" repeatCount="indefinite"/></ellipse><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -22;0 0;0 -14;0 0;0 -25;0 0;0 -16;0 0" dur="3.6s" repeatCount="indefinite"/><g transform="scale(0.8)"><g><path d="M-4 -23 L-8 -11 L-9 -2" stroke="#C6DCC0" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M-13 -3.4 L-5 -3.4 Q-2 -3.4 -2 0 L-13 0 Z" fill="#C4B489"/><animateTransform attributeName="transform" type="rotate" values="0 -4 -23;18 -4 -23;0 -4 -23;12 -4 -23;0 -4 -23" dur="1.8s" repeatCount="indefinite"/></g><g><path d="M4 -23 L8 -11 L9 -2" stroke="#F4F7E8" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M4 -3.4 L13 -3.4 Q16 -3.4 16 0 L4 0 Z" fill="#DCCFA5"/><animateTransform attributeName="transform" type="rotate" values="0 4 -23;-18 4 -23;0 4 -23;-12 4 -23;0 4 -23" dur="1.8s" repeatCount="indefinite"/></g><rect x="-15" y="-44" width="12" height="20" rx="4" fill="#E8590C"/><rect x="-16" y="-49" width="11" height="5.5" rx="2.7" fill="#DCCFA5"/><path d="M-2 -44 Q-12 -48 -21 -43 Q-14 -37 -6 -40 Z" fill="#E8590C"><animateTransform attributeName="transform" type="rotate" values="-12 -2 -44;14 -2 -44;-12 -2 -44" dur="0.5s" repeatCount="indefinite"/></path><path d="M-6 -43 Q0 -47 6 -43 L7 -23 Q0 -21 -6 -23 Z" fill="#F4F7E8"/><path d="M-6 -43 Q0 -47 6 -43 L5 -37 Q0 -39 -6 -37 Z" fill="#165B33"/><rect x="-2" y="-49.2" width="4.8" height="5.2" rx="2" fill="#F4F7E8"/><circle cx="0.6" cy="-52.6" r="5.8" fill="#F4F7E8"/><path d="M-9 -55.4 Q0.6 -58.4 10.4 -54.8 Q0.6 -53 -9 -55.4 Z" fill="#123F33"/><path d="M-5.2 -55.8 L-3.6 -62.2 Q0.6 -63.8 5.2 -61.8 L6 -55.2 Z" fill="#165B33"/><path d="M-4.6 -57 Q0.6 -58.3 5.5 -56.4" stroke="#DCCFA5" stroke-width="1.9" stroke-linecap="round" fill="none"/><g><animateTransform attributeName="transform" type="rotate" values="-10 -5 -41;12 -5 -41;-10 -5 -41" dur="0.72s" repeatCount="indefinite"/><path d="M-5 -41 L-12 -51 L-16 -60" stroke="#F4F7E8" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="-16.5" cy="-60.5" r="2.3" fill="#DCCFA5"/></g><g><animateTransform attributeName="transform" type="rotate" values="10 5 -41;-12 5 -41;10 5 -41" dur="0.72s" repeatCount="indefinite"/><path d="M5 -41 L12 -51 L17 -60" stroke="#F4F7E8" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="17.5" cy="-60.5" r="2.3" fill="#DCCFA5"/><line x1="17" y1="-56" x2="27" y2="-75" stroke="#F4F7E8" stroke-width="1.9" stroke-linecap="round"/><ellipse cx="26" cy="-73" rx="2.6" ry=".9" transform="rotate(-62 26 -73)" fill="#E8590C"/></g></g></g></g><g aria-hidden="true"><g transform="translate(1338 38)" opacity="0"><animate attributeName="opacity" values="0;0;1;0.9;0;0" keyTimes="0;0.74;0.765;0.82;0.87;1" dur="30s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="scale" values="0.1;0.1;1.25;1.45;1.45" keyTimes="0;0.74;0.79;0.87;1" dur="30s" repeatCount="indefinite"/><animateTransform attributeName="transform" additive="sum" type="translate" values="0 0;0 0;0 12;0 12" keyTimes="0;0.76;0.87;1" dur="30s" repeatCount="indefinite"/><use href="#fw-burst-gold" xlink:href="#fw-burst-gold"/></g></g><g transform="translate(1396 30)" opacity="0"><animate attributeName="opacity" values="0;0;1;0.92;0;0" keyTimes="0;0.785;0.81;0.87;0.92;1" dur="30s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="scale" values="0.1;0.1;1.15;1.35;1.35" keyTimes="0;0.785;0.84;0.92;1" dur="30s" repeatCount="indefinite"/><animateTransform attributeName="transform" additive="sum" type="translate" values="0 0;0 0;0 14;0 14" keyTimes="0;0.81;0.92;1" dur="30s" repeatCount="indefinite"/><use href="#fw-burst-mint" xlink:href="#fw-burst-mint"/></g></g><g transform="translate(1288 46)" opacity="0"><animate attributeName="opacity" values="0;0;1;0.92;0;0" keyTimes="0;0.84;0.865;0.93;0.985;1" dur="30s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="scale" values="0.1;0.1;1.2;1.4;1.4" keyTimes="0;0.84;0.9;0.985;1" dur="30s" repeatCount="indefinite"/><animateTransform attributeName="transform" additive="sum" type="translate" values="0 0;0 0;0 12;0 12" keyTimes="0;0.865;0.985;1" dur="30s" repeatCount="indefinite"/><use href="#fw-burst-gold" xlink:href="#fw-burst-gold"/></g></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.75;0.77;0.96;0.99" dur="30s" repeatCount="indefinite"/><rect x="1312" y="14" width="4" height="7" rx="1" fill="#FFD452"><animate attributeName="y" values="14;14;138;138" keyTimes="0;0.75;0.99;1" dur="30s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.45;1;0.5;1" dur="0.9s" repeatCount="indefinite"/></rect><circle cx="1332" cy="18" r="2.4" fill="#FF7A2F"><animate attributeName="cy" values="18;18;142;142" keyTimes="0;0.76;0.98;1" dur="30s" repeatCount="indefinite"/></circle><rect x="1352" y="10" width="4.2" height="6.5" rx="1" fill="#A7F0DD"><animate attributeName="y" values="10;10;140;140" keyTimes="0;0.75;0.97;1" dur="30s" repeatCount="indefinite"/></rect><circle cx="1368" cy="22" r="2.5" fill="#FFF8DC"><animate attributeName="cy" values="22;22;144;144" keyTimes="0;0.78;0.99;1" dur="30s" repeatCount="indefinite"/></circle><rect x="1384" y="12" width="4" height="7" rx="1" fill="#B8D88A"><animate attributeName="y" values="12;12;136;136" keyTimes="0;0.77;0.99;1" dur="30s" repeatCount="indefinite"/></rect><circle cx="1404" cy="16" r="2.4" fill="#FFD452"><animate attributeName="cy" values="16;16;140;140" keyTimes="0;0.79;0.99;1" dur="30s" repeatCount="indefinite"/></circle><rect x="1420" y="20" width="3.8" height="6.5" rx="1" fill="#FF7A2F"><animate attributeName="y" values="20;20;138;138" keyTimes="0;0.76;0.98;1" dur="30s" repeatCount="indefinite"/></rect><circle cx="1298" cy="26" r="2.2" fill="#A7F0DD"><animate attributeName="cy" values="26;26;146;146" keyTimes="0;0.82;0.99;1" dur="30s" repeatCount="indefinite"/></circle><rect x="1344" y="24" width="3.8" height="6" rx="1" fill="#FFF8DC"><animate attributeName="y" values="24;24;148;148" keyTimes="0;0.81;0.99;1" dur="30s" repeatCount="indefinite"/></rect><circle cx="1376" cy="14" r="2.2" fill="#FFD452"><animate attributeName="cy" values="14;14;145;145" keyTimes="0;0.8;0.99;1" dur="30s" repeatCount="indefinite"/></circle></g></g></g><use href="#trekking-hiker-icon" xlink:href="#trekking-hiker-icon" class="hiker-static" transform="translate(48 103)"/></svg>
+<footer><div class="wrap">
+ <div class="fc">
+  <div><a class="logo" href="index.html" style="color:#fff;margin-bottom:10px"><img src="images/logo.jpg" alt="" width="36" height="36" onerror="this.onerror=null;this.src='images/lung-cung.jpg'">TREKAHOLIC</a><p style="color:#A7F0DD">Đơn vị tổ chức trekking nhóm nhỏ tại Tây Bắc từ 2019. Mỗi hành trình đều có hướng dẫn viên địa phương và porter chuyên nghiệp.</p></div>
+  <div><h4>Tour nổi bật</h4><a href="tours.html">Fansipan 3N2Đ · Cung Sín Chải</a><a href="tours.html">Tà Năng – Phan Dũng 2N1Đ</a><a href="tours.html">Lảo Thẩn 2N1Đ</a></div>
+  <div><h4>Hỗ trợ</h4><a href="#">Chính sách huỷ tour</a><a href="#">Bảo hiểm hành trình</a><a href="#">Chuẩn bị thể lực</a><a href="#">Hỏi đáp thường gặp</a></div>
+  <div><h4>Liên hệ</h4><a>018 Mường Hoa, Sa Pa, Lào Cai</a><a href="tel:0912345678">0912 345 678</a><a href="mailto:hello@trekaholic.vn">hello@trekaholic.vn</a></div>
+ </div>
+ <div class="bot"><span>© 2026 Trekaholic. Giấy phép kinh doanh lữ hành</span><span>Website phục vụ đồ án Phát triển ứng dụng thương mại điện tử.</span></div>
+</div></footer>
+
+<script>
+/* ===== DỮ LIỆU (sửa ở đây). Số liệu cung Tà Năng và Lảo Thẩn là minh hoạ, hãy kiểm tra lại ===== */
+const YEAR=2027, fmt=n=>n.toLocaleString('vi-VN')+' đ';
+const TOURS=[
+ {id:'fs',name:'Fansipan 3N2Đ · Sín Chải',route:'Sín Chải',color:'#0b5d3b',price:4290000,url:'tours.html',start:[1,9],step:14,days:'3 ngày 2 đêm',
+  img:'images/sinchai.png',bg:'#3d5a2c,#16241b',tag:'Bán chạy',loc:'Sa Pa, Lào Cai',km:'38 km',alt:'3.143 m',lvl:'3/5',
+  desc:'Đường mòn lâu đời nhất lên Fansipan, qua ruộng bậc thang, rừng trúc già và ngủ đêm trong lán gỗ.',lat:22.35,lng:103.80,z:11},
+ {id:'tn',name:'Tà Năng – Phan Dũng 2N1Đ',route:'Tà Năng – Phan Dũng',color:'#e8590c',price:2490000,url:'tours.html',start:[1,30],step:28,days:'2 ngày 1 đêm',
+  img:'images/ta-nang-phan-dung.png',bg:'#b7791f,#3b3a1c',tag:'Đồi cỏ',loc:'Lâm Đồng – Bình Thuận',km:'55 km',alt:'1.400 m',lvl:'4/5',
+  desc:'Cung đường băng qua đồi cỏ và rừng khộp, được nhiều người xem là tuyến trekking đẹp nhất phía Nam.',lat:11.73,lng:108.06,z:10},
+ {id:'lt',name:'Lảo Thẩn 2N1Đ',route:'Lảo Thẩn',color:'#2b6cb0',price:1890000,url:'tours.html',start:[1,16],step:28,days:'2 ngày 1 đêm',
+  img:'images/lao-than.jpg.png',bg:'#2c5282,#1a202c',tag:'Săn mây',loc:'Y Tý, Lào Cai',km:'18 km',alt:'2.860 m',lvl:'2/5',
+  desc:'Cung ngắn, dễ đi, nổi tiếng với biển mây và những bản làng của người Hà Nhì.',lat:22.64,lng:103.62,z:11}];
+const SEAT_FIX={'2027-01-09':4,'2027-01-23':8,'2027-02-06':10}; // khớp với trang tours.html
+/* ===== TẠO NGÀY KHỞI HÀNH ===== */
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const DEP={}; // 'YYYY-MM-DD' -> [{t,left}]
+TOURS.forEach(t=>{const d=new Date(YEAR,t.start[0]-1,t.start[1]);
+ while(d.getFullYear()===YEAR){const k=iso(d);const left=t.id==='fs'&&SEAT_FIX[k]!==undefined?SEAT_FIX[k]:3+((d.getDate()*7+d.getMonth()*5)%9);
+  (DEP[k]=DEP[k]||[]).push({t,left});d.setDate(d.getDate()+t.step)}});
+let filter='all', sel=null;
+/* ===== CUNG ĐƯỜNG ===== */
+document.getElementById('routes').innerHTML=TOURS.map(t=>`<article class="rc"><div class="im" style="--card-start:${t.bg.split(',')[0]};--card-end:${t.bg.split(',')[1]}"><img src="${t.img}?v=2" alt="Cảnh cung đường ${t.route}" loading="lazy" onerror="this.style.display='none'"><span>${t.tag}</span></div>
+ <div class="bd"><h3>${t.route}</h3><div style="font-size:11.5px;color:var(--mu)">${t.loc} · ${t.days}</div><p>${t.desc}</p>
+ <div class="st"><div>Quãng đường<b>${t.km}</b></div><div>Cao nhất<b>${t.alt}</b></div><div>Độ khó<b>${t.lvl}</b></div><div>Giá từ<b>${(t.price/1e6).toFixed(2)}tr</b></div></div>
+ <div class="acts"><button class="btn line" onclick="goMap('${t.id}')">Xem trên bản đồ</button><button class="btn" onclick="goCal('${t.id}')">Xem lịch</button></div></div></article>`).join('');
+/* ===== BẢN ĐỒ ===== */
+const map=document.getElementById('map');
+function goMap(id){const t=TOURS.find(x=>x.id===id);map.src=`https://www.google.com/maps?q=${t.lat},${t.lng}&z=${t.z}&t=p&output=embed`;
+ document.querySelectorAll('#ml button').forEach(b=>b.classList.toggle('on',b.dataset.id===id));
+ if(event&&event.target.closest('.acts'))document.querySelector('.mapbox').scrollIntoView({behavior:'smooth',block:'center'})}
+document.getElementById('ml').innerHTML=TOURS.map(t=>`<button data-id="${t.id}" onclick="goMap('${t.id}')"><b>${t.route}</b><small>${t.loc} · ${t.km}</small></button>`).join('');
+/* ===== LỊCH ===== */
+function goCal(id){setFilter(id);document.getElementById('lich').scrollIntoView({behavior:'smooth'})}
+function setFilter(f){filter=f;sel=null;drawChips();drawYear();drawSide()}
+function drawChips(){document.getElementById('chips').innerHTML=[{id:'all',name:'Tất cả tour',color:'#999'},...TOURS].map(t=>`<button class="chip ${filter===t.id?'on':''}" onclick="setFilter('${t.id}')"><i style="background:${t.color}"></i>${t.name}</button>`).join('')}
+const visible=k=>(DEP[k]||[]).filter(x=>filter==='all'||x.t.id===filter);
+function drawYear(){const now=iso(new Date());let h='';
+ for(let m=0;m<12;m++){const first=(new Date(YEAR,m,1).getDay()+6)%7,n=new Date(YEAR,m+1,0).getDate();let cnt=0,cells='';
+  for(let i=0;i<first;i++)cells+='<span></span>';
+  for(let d=1;d<=n;d++){const k=YEAR+'-'+String(m+1).padStart(2,'0')+'-'+String(d).padStart(2,'0'),v=visible(k);
+   if(v.length){cnt++;cells+=`<button class="${sel===k?'sel':''}" onclick="pick('${k}')">${d}<em>${v.map(x=>`<i style="background:${x.t.color}"></i>`).join('')}</em></button>`}
+   else cells+=`<span class="${k<now?'past':''}">${d}</span>`}
+  h+=`<div class="mo"><h4>Tháng ${m+1}<span>${cnt} chuyến</span></h4><div class="dg">${['T2','T3','T4','T5','T6','T7','CN'].map(x=>`<b>${x}</b>`).join('')}${cells}</div></div>`}
+ document.getElementById('yr').innerHTML=h}
+function pick(k){sel=k;drawYear();drawSide()}
+const wd=['Chủ nhật','Thứ Hai','Thứ Ba','Thứ Tư','Thứ Năm','Thứ Sáu','Thứ Bảy'];
+function depCard(k,x){const d=new Date(k+'T00:00:00'),dd=String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0')+'/'+d.getFullYear();
+ return `<div class="dep" style="border-left-color:${x.t.color}"><b>${x.t.name}</b><small>${wd[d.getDay()]}, ${dd} · ${x.t.days}</small><small>${fmt(x.t.price)}/khách · <span class="${x.left<=4?'low':''}">còn ${x.left} chỗ</span></small>
+ <a class="btn" href="${x.t.url}?date=${k}#dat-tour">Đặt chỗ</a></div>`}
+function drawSide(){const s=document.getElementById('side');
+ if(sel){s.innerHTML=`<h3>Ngày đã chọn</h3>${visible(sel).map(x=>depCard(sel,x)).join('')}<button class="btn line" style="margin-top:12px;width:100%" onclick="sel=null;drawYear();drawSide()">Bỏ chọn</button>`;return}
+ const now=iso(new Date()),up=Object.keys(DEP).sort().filter(k=>k>=now&&visible(k).length).slice(0,4),list=up.length?up:Object.keys(DEP).sort().filter(k=>visible(k).length).slice(0,4);
+ s.innerHTML=`<h3>Khởi hành sắp tới</h3>${list.map(k=>visible(k).map(x=>depCard(k,x)).join('')).join('')}<p class="note">Mỗi đoàn tối đa 12 khách. Huỷ miễn phí trước 48 giờ.</p>`}
+drawChips();drawYear();drawSide();goMap('fs');
+/* ===== SLIDESHOW ĐỘNG CHO BANNER CUNG ĐƯỜNG ===== */
+(function(){
+ const slides=[...document.querySelectorAll('#hero-slides .hero-slide')];
+ const pills=[...document.querySelectorAll('#hero-switcher .hero-pill')];
+ if(slides.length<2)return;
+ let idx=0,timer=null;
+ const DELAY=6000;
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function show(next){
+  idx=(next+slides.length)%slides.length;
+  slides.forEach((s,i)=>{
+   if(i===idx){s.classList.remove('is-active');void s.offsetWidth;s.classList.add('is-active')}
+   else s.classList.remove('is-active');
+  });
+  pills.forEach((p,i)=>{
+   if(i===idx){p.classList.remove('is-active');void p.offsetWidth;p.classList.add('is-active');p.setAttribute('aria-pressed','true')}
+   else{p.classList.remove('is-active');p.setAttribute('aria-pressed','false')}
+  });
+ }
+ function restart(){
+  clearInterval(timer);
+  if(!reduce)timer=setInterval(()=>show(idx+1),DELAY);
+ }
+ pills.forEach(p=>p.addEventListener('click',()=>{show(Number(p.dataset.heroIdx));restart()}));
+ const hero=document.querySelector('.hero');
+ if(hero&&!reduce){
+  hero.addEventListener('mouseenter',()=>{hero.classList.add('is-paused');clearInterval(timer)});
+  hero.addEventListener('mouseleave',()=>{hero.classList.remove('is-paused');restart()});
+ }
+ restart();
+})();
+</script>
+<script src="js/ecommerce-header.js"></script>
+<script src="js/noi-backend.js"></script></body>
+</html>

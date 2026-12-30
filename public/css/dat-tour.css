@@ -1,0 +1,18 @@
+.tk-wrap{width:min(720px,92%);margin:40px auto 60px;font-family:'DM Sans',Arial,sans-serif}
+.tk-card{background:#fff;border:1px solid #e6e9e4;border-radius:20px;padding:32px;box-shadow:0 18px 44px rgba(22,91,51,.08)}
+.tk-card h1{font-family:'Playfair Display',Georgia,serif;margin:0 0 6px;font-size:30px;color:#202923}
+.tk-card p{color:#707971;line-height:1.6}
+.tk-card label{display:block;font-size:13px;font-weight:600;margin:16px 0 6px}
+.tk-card input,.tk-card select{width:100%;padding:12px;border:1px solid #d9dcd4;border-radius:10px;font:inherit;box-sizing:border-box}
+.tk-total{display:flex;justify-content:space-between;margin:22px 0;padding-top:18px;border-top:1px dashed #d9dcd4;font-size:18px;font-weight:700}
+.tk-btn{display:inline-block;background:#165B33;color:#fff!important;border:0;border-radius:12px;padding:13px 22px;font:inherit;font-weight:700;cursor:pointer;text-align:center}
+.tk-btn.line{background:#fff;color:#165B33!important;border:1.5px solid #165B33}
+.tk-btn[disabled]{opacity:.5}
+.tk-full{width:100%}
+.tk-error{color:#b42318!important;font-weight:600}
+.tk-center{text-align:center}
+.tk-icon{width:76px;height:76px;margin:0 auto 16px;border-radius:50%;display:grid;place-items:center;font-size:36px;font-weight:700;background:#e7f2e9;color:#165B33}
+.tk-icon.bad{background:#fdecea;color:#b42318}
+.tk-info{margin:22px 0;text-align:left}
+.tk-info div{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid #eef0ec}
+.tk-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
